@@ -3,7 +3,6 @@ package text;
 
 import general.Weather;
 
-import static general.Weather.*;
 
 public class StoryText {
     public static String getIntroduction() {
@@ -23,11 +22,11 @@ public class StoryText {
     }
 
     public static String getWeatherText(Weather weatherType) {
-        switch (weatherType) {
-            case SUNNY: return "Был яркий солнечный день.";
-            case RAINY: return "Небо было застлано облаками и все были не в духе";
-            default: return "";
-        }
+        return switch (weatherType) {
+            case SUNNY -> "Был яркий солнечный день.";
+            case RAINY -> "Небо было застлано облаками и все были не в духе";
+            default -> "";
+        };
     }
 
     public static String getCatastropheText() {

@@ -33,7 +33,6 @@ public class Story implements VarPiece {
                 hero.setReadyOrNot(true);
                 int travelTime = Character.getMax(hero, polic1);
                 System.out.println(StoryText.getPathFoundText(travelTime));
-                return;
             } else {
                 throw new WhatsMeaningExeption();
             }
@@ -55,7 +54,7 @@ public class Story implements VarPiece {
         } else if (rand < 0.75) {
             try {
                 Item usedCard = hero.useItem("карточка-реверс");
-                boolean cardValid = usedCard != null ? hero.getPower() > 50 : false;
+                boolean cardValid = usedCard != null && hero.getPower() > 50;
 
                 if (cardValid) {
                     actions.card(hero);

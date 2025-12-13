@@ -20,7 +20,7 @@ public class PerformingActions {
     public void confession(Character ch1) {
         ch1.setReadyOrNot(false);
 
-        System.out.println(ch1.getName() + " признался.");
+        System.out.println(ch1.getName() + " признался в краже. Его посадили, а Незнайку отпустили. Конец!!!");
     }
 
     public void card(Character ch1) {
