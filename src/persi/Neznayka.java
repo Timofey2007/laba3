@@ -10,7 +10,7 @@ public final class Neznayka extends Character{
         setReadyOrNot(Objects.requireNonNull(chooseRandomItem()).equals(Item.CARD));
     }
     @Override
-    public void description(){
+    public void printDescription(){
         System.out.println("""
                 Незнайка был добрым малым, но также и весьма неуклюжим, из-за чего он \n
                 

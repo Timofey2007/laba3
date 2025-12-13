@@ -11,7 +11,7 @@ public final class Drigl extends Character {
     }
 
     @Override
-    public void description(){
+    public void printDescription(){
         System.out.println("Вригль был прилежным полицейским, любящим свою " +
                 "\nстрану и искренне верящим в понятие справедливости. ");
     }

@@ -99,7 +99,7 @@ public abstract class Character implements VarPiece {
                 getClass().getSimpleName(), name, age, growth, getPower());
     }
     @Override
-    public void description() {
+    public void printDescription() {
         // Пустая реализация
     }
 }

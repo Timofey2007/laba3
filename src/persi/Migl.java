@@ -12,7 +12,7 @@ public final class Migl extends Character{
     }
 
     @Override
-    public void description(){
+    public void printDescription(){
         System.out.println("""
                 Хоть Мигль и был полицейским, одними должностными обязанностями он \n
                 

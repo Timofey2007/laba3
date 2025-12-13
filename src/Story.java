@@ -10,7 +10,7 @@ import static general.Weather.*;
 
 public class Story implements VarPiece {
     @Override
-    public void description() {
+    public void printDescription() {
         System.out.println(StoryText.getIntroduction());
     }
 
@@ -21,7 +21,7 @@ public class Story implements VarPiece {
             throw new RuntimeException(StoryText.getCatastropheText());
         }
 
-        String weatherText = StoryText.getWeatherText(weather == SUNNY ? "SUNNY" : "RAINY");
+        String weatherText = StoryText.getWeatherText(weather);
         System.out.println(weatherText);
     }
 
@@ -47,10 +47,10 @@ public class Story implements VarPiece {
         double rand = Math.random();
 
         if (rand < 0.25) {
-            herosFriend.description();
+            herosFriend.printDescription();
             actions.checkWindow(herosFriend);
         } else if (rand < 0.5) {
-            herosFriend.description();
+            herosFriend.printDescription();
             actions.confession(herosFriend);
         } else if (rand < 0.75) {
             try {
@@ -60,7 +60,6 @@ public class Story implements VarPiece {
                 if (cardValid) {
                     actions.card(hero);
                     System.out.println(CourtText.getVerdictText(true, 0));
-                    return;
                 } else {
                     throw new HasntItemExeption();
                 }
@@ -81,7 +80,7 @@ public class Story implements VarPiece {
         Vrigl judje = new Vrigl("Вригль");
         Story story = new Story();
 
-        story.description();
+        story.printDescription();
 
         try {
             story.varriative1();
@@ -90,13 +89,13 @@ public class Story implements VarPiece {
             System.out.println(e.getMessage());
         }
 
-        hero.description();
-        polic1.description();
+        hero.printDescription();
+        polic1.printDescription();
 
         story.varriative2(polic1, hero);
 
-        polic2.description();
-        judje.description();
+        polic2.printDescription();
+        judje.printDescription();
 
         if (getWeather() == SUNNY) {
             boolean judgeCanHelp = judje.doYes();
@@ -110,7 +109,6 @@ public class Story implements VarPiece {
                 } else {
                     System.out.println(CourtText.getPolicemanFoundFileText());
                 }
-                System.exit(0);
             } else {
                 System.out.println(CourtText.getFileNotFoundText());
             }

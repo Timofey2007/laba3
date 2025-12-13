@@ -1,5 +1,10 @@
 package text;
 
+
+import general.Weather;
+
+import static general.Weather.*;
+
 public class StoryText {
     public static String getIntroduction() {
         return "О дивный новый мир, сколь он прекрасен. \nБыл день.";
@@ -17,10 +22,10 @@ public class StoryText {
                 "решил отпустить нашего героя на свободу.";
     }
 
-    public static String getWeatherText(String weatherType) {
+    public static String getWeatherText(Weather weatherType) {
         switch (weatherType) {
-            case "SUNNY": return "Был яркий солнечный день.";
-            case "RAINY": return "Небо было застлано облаками и все были не в духе";
+            case SUNNY: return "Был яркий солнечный день.";
+            case RAINY: return "Небо было застлано облаками и все были не в духе";
             default: return "";
         }
     }

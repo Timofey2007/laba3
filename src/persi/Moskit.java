@@ -10,7 +10,7 @@ public final class Moskit extends Character{
 
     }
     @Override
-    public void description(){
+    public void printDescription(){
         System.out.println("Москит был очень эмоциональной персоной, что иногда мешало его " +
                 "\nновым знакомствам, но Незнайка принимал его таким каким был, что второй " +
                 "невероятно ценил.");

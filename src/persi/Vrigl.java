@@ -12,7 +12,7 @@ public final class Vrigl extends Character{
       }
 
     @Override
-    public void description(){
+    public void printDescription(){
         System.out.println("""
                 Сколько Вригль себя помнит, во всех ситуациях он всегда искал истину.\n
                 

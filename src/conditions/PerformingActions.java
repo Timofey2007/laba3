@@ -13,7 +13,8 @@ public class PerformingActions {
         // возраст растет от прыжков
         ch1.setAge(ch1.getAge() + attempts);
         System.out.println(ch1.getName() + " (сила: " + ch1.getPower() + ") прыгает на окне. ");
-        System.out.println("Потребовалось " + attempts + " попыток.");
+        System.out.println("Потребовалось " + attempts + " попыток. Он спас незнайку сбежав с ним из зала суда и уехал жить "+
+                "с ним на теплые острова, где дай Бог знают, что такое гражданство. Конец!!!");
     }
 
     public void confession(Character ch1) {
